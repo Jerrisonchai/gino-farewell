@@ -7,3 +7,6 @@ React web app (`src/`)
 
 ## Run Locally
 See `src/` for the app source and `docs/` for build notes.
+
+## Live
+https://jerrisonchai.github.io/gino-farewell/
